@@ -32,6 +32,8 @@ def check(line):
     assert line.strip() == line, "no padding around the line"
     assert "\n" not in line, "one line only"
     assert "Download" in line, "store listings close with the invite"
+    assert line.count("\u2022") == 3, "three scannable features"
+    assert line.endswith("forgiven!"), "close on the forgiven arrival"
     return line
 
 
